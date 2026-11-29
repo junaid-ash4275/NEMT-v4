@@ -1,3 +1,4 @@
+import WrapForge from "./components/WrapForge";
 import SlugForge from "./components/SlugForge";
 import IndentForge from "./components/IndentForge";
 import LineForge from "./components/LineForge";
@@ -91,6 +92,7 @@ import JwtDecoder from "./components/JwtDecoder";
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <WrapForge />
       <SlugForge />
       <IndentForge />
       <LineForge />
