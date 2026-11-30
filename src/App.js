@@ -1,12 +1,3 @@
-import WrapForge from "./components/WrapForge";
-import SlugForge from "./components/SlugForge";
-import IndentForge from "./components/IndentForge";
-import LineForge from "./components/LineForge";
-import TableForge from "./components/TableForge";
-import ParamForge from "./components/ParamForge";
-import HashForge from "./components/HashForge";
-import Base64Forge from "./components/Base64Forge";
-import CaseForge from "./components/CaseForge";
 import WattLedger from "./components/WattLedger";
 import WordCounter from "./components/WordCounter";
 import KeyShare from "./components/KeyShare";
@@ -92,15 +83,6 @@ import JwtDecoder from "./components/JwtDecoder";
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
-      <WrapForge />
-      <SlugForge />
-      <IndentForge />
-      <LineForge />
-      <TableForge />
-      <ParamForge />
-      <HashForge />
-      <Base64Forge />
-      <CaseForge />
       <CurlCrafter />
       <JwtDecoder />
       <WattLedger />
