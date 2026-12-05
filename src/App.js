@@ -80,12 +80,12 @@ import TypeScaleStudio from "./components/TypeScaleStudio";
 import TypeDraft from "./components/TypeDraft";
 import CurlCrafter from "./components/CurlCrafter";
 import JwtDecoder from "./components/JwtDecoder";
-import CsvForge from "./components/CsvForge";
+import GlyphLens from "./components/GlyphLens";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
-      <CsvForge />
+      <GlyphLens />
       <TypeDraft />
       <CurlCrafter />
       <JwtDecoder />
