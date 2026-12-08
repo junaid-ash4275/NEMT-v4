@@ -81,11 +81,13 @@ import TypeDraft from "./components/TypeDraft";
 import CurlCrafter from "./components/CurlCrafter";
 import JwtDecoder from "./components/JwtDecoder";
 import CaseForge from "./components/CaseForge";
+import DigestBench from "./components/DigestBench";
 import GlyphLens from "./components/GlyphLens";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <DigestBench />
       <CaseForge />
       <GlyphLens />
       <TypeDraft />
