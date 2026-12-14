@@ -1,3 +1,4 @@
+import DurationDesk from "./components/DurationDesk";
 import WattLedger from "./components/WattLedger";
 import WordCounter from "./components/WordCounter";
 import KeyShare from "./components/KeyShare";
@@ -110,6 +111,7 @@ function App() {
       <CSSGridStudio />
       <EasingCurveStudio />
       <MeetingMeter />
+      <DurationDesk />
       <DiffLens />
       <GitCommitCrafter />
       <DNASequenceAnalyzer />
