@@ -40,6 +40,7 @@ import MarkdownPreviewer from "./components/MarkdownPreviewer";
 import WorldClock from "./components/WorldClock";
 import ZenFocus from "./components/ZenFocus";
 import TimeZoneConverter from "./components/TimeZoneConverter";
+import DateSpan from "./components/DateSpan";
 import QRCodeGenerator from "./components/QRCodeGenerator";
 import EmotionJournal from "./components/EmotionJournal";
 import DecisionSpinner from "./components/DecisionSpinner";
@@ -139,6 +140,7 @@ function App() {
       <UnixTimestampConverter />
       <ReadingSpeedTest />
       <TimeZoneConverter />
+      <DateSpan />
       <MorseCodeConverter />
       <ToneGenerator />
       <TextToSpeech />
