@@ -86,10 +86,12 @@ import CaseForge from "./components/CaseForge";
 import LineSorter from "./components/LineSorter";
 import DigestBench from "./components/DigestBench";
 import GlyphLens from "./components/GlyphLens";
+import PercentageCalculator from "./components/PercentageCalculator";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <PercentageCalculator />
       <DigestBench />
       <CaseForge />
       <LineSorter />
