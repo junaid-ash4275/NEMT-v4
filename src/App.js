@@ -88,10 +88,12 @@ import DigestBench from "./components/DigestBench";
 import GlyphLens from "./components/GlyphLens";
 import PercentageCalculator from "./components/PercentageCalculator";
 import UnitPriceCompare from "./components/UnitPriceCompare";
+import TransferTime from "./components/TransferTime";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <TransferTime />
       <UnitPriceCompare />
       <PercentageCalculator />
       <DigestBench />
