@@ -90,10 +90,12 @@ import PercentageCalculator from "./components/PercentageCalculator";
 import UnitPriceCompare from "./components/UnitPriceCompare";
 import PickupBufferCheck from "./components/PickupBufferCheck";
 import TransferTime from "./components/TransferTime";
+import CampaignLinkBuilder from "./components/CampaignLinkBuilder";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <CampaignLinkBuilder />
       <PickupBufferCheck />
       <TransferTime />
       <UnitPriceCompare />
