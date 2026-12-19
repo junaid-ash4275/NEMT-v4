@@ -92,10 +92,12 @@ import PickupBufferCheck from "./components/PickupBufferCheck";
 import TransferTime from "./components/TransferTime";
 import CampaignLinkBuilder from "./components/CampaignLinkBuilder";
 import ServiceZipCheck from "./components/ServiceZipCheck";
+import BusinessDayPlanner from "./components/BusinessDayPlanner";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <BusinessDayPlanner />
       <ServiceZipCheck />
       <CampaignLinkBuilder />
       <PickupBufferCheck />
