@@ -93,10 +93,12 @@ import TransferTime from "./components/TransferTime";
 import CampaignLinkBuilder from "./components/CampaignLinkBuilder";
 import ServiceZipCheck from "./components/ServiceZipCheck";
 import BusinessDayPlanner from "./components/BusinessDayPlanner";
+import FuelRangePlanner from "./components/FuelRangePlanner";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <FuelRangePlanner />
       <BusinessDayPlanner />
       <ServiceZipCheck />
       <CampaignLinkBuilder />
