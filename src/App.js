@@ -94,10 +94,12 @@ import CampaignLinkBuilder from "./components/CampaignLinkBuilder";
 import ServiceZipCheck from "./components/ServiceZipCheck";
 import BusinessDayPlanner from "./components/BusinessDayPlanner";
 import FuelRangePlanner from "./components/FuelRangePlanner";
+import WeeklyTimesheet from "./components/WeeklyTimesheet";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <WeeklyTimesheet />
       <FuelRangePlanner />
       <BusinessDayPlanner />
       <ServiceZipCheck />
