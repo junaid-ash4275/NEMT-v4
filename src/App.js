@@ -95,10 +95,12 @@ import ServiceZipCheck from "./components/ServiceZipCheck";
 import BusinessDayPlanner from "./components/BusinessDayPlanner";
 import FuelRangePlanner from "./components/FuelRangePlanner";
 import WeeklyTimesheet from "./components/WeeklyTimesheet";
+import IPv4SubnetCalculator from "./components/IPv4SubnetCalculator";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <IPv4SubnetCalculator />
       <WeeklyTimesheet />
       <FuelRangePlanner />
       <BusinessDayPlanner />
