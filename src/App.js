@@ -96,10 +96,12 @@ import BusinessDayPlanner from "./components/BusinessDayPlanner";
 import FuelRangePlanner from "./components/FuelRangePlanner";
 import WeeklyTimesheet from "./components/WeeklyTimesheet";
 import IPv4SubnetCalculator from "./components/IPv4SubnetCalculator";
+import Base64TextConverter from "./components/Base64TextConverter";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <Base64TextConverter />
       <IPv4SubnetCalculator />
       <WeeklyTimesheet />
       <FuelRangePlanner />
