@@ -98,10 +98,12 @@ import WeeklyTimesheet from "./components/WeeklyTimesheet";
 import IPv4SubnetCalculator from "./components/IPv4SubnetCalculator";
 import Base64TextConverter from "./components/Base64TextConverter";
 import ListCompare from "./components/ListCompare";
+import TripCostEstimate from "./components/TripCostEstimate";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <TripCostEstimate />
       <ListCompare />
       <Base64TextConverter />
       <IPv4SubnetCalculator />
