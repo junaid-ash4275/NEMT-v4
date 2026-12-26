@@ -99,10 +99,12 @@ import IPv4SubnetCalculator from "./components/IPv4SubnetCalculator";
 import Base64TextConverter from "./components/Base64TextConverter";
 import ListCompare from "./components/ListCompare";
 import TripCostEstimate from "./components/TripCostEstimate";
+import DispatchCoverageCheck from "./components/DispatchCoverageCheck";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <DispatchCoverageCheck />
       <TripCostEstimate />
       <ListCompare />
       <Base64TextConverter />
