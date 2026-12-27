@@ -100,10 +100,12 @@ import Base64TextConverter from "./components/Base64TextConverter";
 import ListCompare from "./components/ListCompare";
 import TripCostEstimate from "./components/TripCostEstimate";
 import DispatchCoverageCheck from "./components/DispatchCoverageCheck";
+import TripMileage from "./components/TripMileage";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <TripMileage />
       <DispatchCoverageCheck />
       <TripCostEstimate />
       <ListCompare />
