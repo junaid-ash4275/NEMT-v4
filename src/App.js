@@ -101,10 +101,12 @@ import ListCompare from "./components/ListCompare";
 import TripCostEstimate from "./components/TripCostEstimate";
 import DispatchCoverageCheck from "./components/DispatchCoverageCheck";
 import TripMileage from "./components/TripMileage";
+import VehicleCapacityCheck from "./components/VehicleCapacityCheck";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <VehicleCapacityCheck />
       <TripMileage />
       <DispatchCoverageCheck />
       <TripCostEstimate />
