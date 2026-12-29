@@ -103,10 +103,12 @@ import DispatchCoverageCheck from "./components/DispatchCoverageCheck";
 import TripMileage from "./components/TripMileage";
 import VehicleCapacityCheck from "./components/VehicleCapacityCheck";
 import AppointmentPickupPlanner from "./components/AppointmentPickupPlanner";
+import PickupWaitCalculator from "./components/PickupWaitCalculator";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <PickupWaitCalculator />
       <AppointmentPickupPlanner />
       <VehicleCapacityCheck />
       <TripMileage />
