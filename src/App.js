@@ -105,10 +105,12 @@ import VehicleCapacityCheck from "./components/VehicleCapacityCheck";
 import AppointmentPickupPlanner from "./components/AppointmentPickupPlanner";
 import PickupWaitCalculator from "./components/PickupWaitCalculator";
 import ServiceMileageCheck from "./components/ServiceMileageCheck";
+import DuplicateTripCheck from "./components/DuplicateTripCheck";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <DuplicateTripCheck />
       <ServiceMileageCheck />
       <PickupWaitCalculator />
       <AppointmentPickupPlanner />
