@@ -107,10 +107,12 @@ import PickupWaitCalculator from "./components/PickupWaitCalculator";
 import ServiceMileageCheck from "./components/ServiceMileageCheck";
 import DuplicateTripCheck from "./components/DuplicateTripCheck";
 import DriverScheduleCheck from "./components/DriverScheduleCheck";
+import PickupPunctuality from "./components/PickupPunctuality";
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-50 pb-10">
+      <PickupPunctuality />
       <DriverScheduleCheck />
       <DuplicateTripCheck />
       <ServiceMileageCheck />
