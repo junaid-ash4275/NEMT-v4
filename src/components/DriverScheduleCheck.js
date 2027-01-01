@@ -1,18 +1,7 @@
+import parseMinute from './parseMinute';
 import { useId, useMemo, useState } from 'react';
 
 const example = 'D-12, TR-101, 2027-01-04 08:00, 2027-01-04 09:00\nD-12, TR-102, 2027-01-04 09:10, 2027-01-04 10:00\nD-12, TR-103, 2027-01-04 09:45, 2027-01-04 10:30\nD-24, TR-104, 2027-01-04 08:30, 2027-01-04 09:15';
-
-// Treat timestamps as wall-clock minutes in one shared zone, not browser-local dates.
-function parseMinute(value) {
-  const match = /^(\d{4})-(\d{2})-(\d{2})[ T]([01]\d|2[0-3]):([0-5]\d)$/.exec(value);
-  if (!match) return null;
-  const [, y, m, d, h, min] = match.map(Number);
-  if (y < 1000) return null;
-  const time = Date.UTC(y, m - 1, d, h, min);
-  const date = new Date(time);
-  if (date.getUTCFullYear() !== y || date.getUTCMonth() !== m - 1 || date.getUTCDate() !== d) return null;
-  return time / 60000;
-}
 
 function analyze(input, buffer) {
   const entries = [];
